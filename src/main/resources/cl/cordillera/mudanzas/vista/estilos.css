@@ -1,0 +1,102 @@
+/* Estilos de la aplicación (se aplican a todas las vistas con stylesheets="@estilos.css") */
+
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f4f6f8;
+}
+
+.encabezado {
+    -fx-background-color: #1f4e5f;
+    -fx-padding: 14 18 14 18;
+}
+
+.titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo {
+    -fx-text-fill: #cfe3ea;
+}
+
+.barra-filtros {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #dde3e8 transparent;
+}
+
+.barra-estado {
+    -fx-background-color: #e8eef2;
+    -fx-background-radius: 4;
+}
+
+.titulo-formulario {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f4e5f;
+}
+
+.panel-formulario {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #dde3e8;
+    -fx-border-radius: 6;
+}
+
+.texto-destacado {
+    -fx-font-weight: bold;
+}
+
+.costo {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f7a3d;
+}
+
+.texto-error {
+    -fx-text-fill: #c0392b;
+}
+
+.texto-exito {
+    -fx-text-fill: #1f7a3d;
+}
+
+/* Campo marcado en rojo cuando la validación falla */
+.campo-error {
+    -fx-border-color: #c0392b;
+    -fx-border-width: 2;
+    -fx-border-radius: 3;
+}
+
+.boton-principal {
+    -fx-background-color: #1f4e5f;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.boton-peligro {
+    -fx-background-color: #c0392b;
+    -fx-text-fill: white;
+}
+
+/* Colores de la columna Estado */
+.estado-solicitado {
+    -fx-text-fill: #7f6000;
+    -fx-font-weight: bold;
+}
+
+.estado-programado {
+    -fx-text-fill: #1f5fa8;
+    -fx-font-weight: bold;
+}
+
+.estado-en-ruta {
+    -fx-text-fill: #b35c00;
+    -fx-font-weight: bold;
+}
+
+.estado-completado {
+    -fx-text-fill: #1f7a3d;
+    -fx-font-weight: bold;
+}
