@@ -1,0 +1,17 @@
+# Carpeta de compilación de Maven
+target/
+
+# Archivos de NetBeans / IDE
+nbproject/private/
+nb-configuration.xml
+.idea/
+*.iml
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs y temporales
+*.log
+*.tmp
